@@ -31,10 +31,12 @@ A simplie Windows WPF desktop app that simulates basic IoT device management usi
 
 | Category | Tool / Technology | Purpose |
 | :--- | :--- | :--- |
-| **Framework** | .NET 10.0 (WPF) | Used for building the desktop graphical user interface. |
+| **Framework** | .NET (WPF) | Used for building the desktop graphical user interface. |
 | **Architecture** | MVVM Pattern | Ensures a clean separation between business logic and the UI. |
 | **Language** | C# | Primary language for business logic and background services. |
+| **Simulation** | `Random` | Emulates real-time telemetry and connectivity states using timer-based events. |
 | **Data Binding** | `ObservableCollection` | Provides real-time, automatic UI updates when device data changes. |
-| **Logic Control** | `RelayCommand` | Implements `ICommand` to handle user actions without blocking the UI. |
+| **Logic Control** | `RelayCommand` | Implements `Icommands` to handle user actions without blocking the UI. |
 | **Threading** | `Dispatcher` | Safely updates UI elements from the background simulation thread. |
 | **Styling** | XAML Styles | Custom templates and effects for a modern industrial dashboard look. |
+| **IDE** | Visual Studio 2026 | Development and debugging. |
